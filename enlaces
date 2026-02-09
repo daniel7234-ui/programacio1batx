@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+
+  <h2>  <div class="w3-bar w3-white">
+        <a   class="w3-bar-item w3-button" style="background-color:;"> Activitats 1r evaluacio</a>
+       
+    </div>
+  </h2>
+   <a   class="w3-bar-item w3-button" > Daniel Almansa</a>
+  
+</head>
+
+
+<body>
+    <ul>
+
+    <body style="background-color:Gainsboro;">
+
+    <h1>Enlaces exercicis</h1>
+    
+    <h3>Enlaces: </h3>
+        <li><p><a style="color:DodgerBlue;" href="http://www.gimnesia.net/dev/2025/dani/index.html">Informacio animals</a></p><p>- Informacio dels animals i fauna de les Illes Balears</p></li>
+        <li><p><a style="color:DodgerBlue;" href="http://www.gimnesia.net/dev/2025/dani/calculadora.html"> Calculadora</a></p><p>- Calculadora digital</p></li>
+        <li><p><a style="color:DodgerBlue;" href="http://www.gimnesia.net/dev/2025/dani/fauna.html"> Fauna 1</a></p><p>- Fotos de gimnesia generades aleatoriament </p></li>
+        <li><p><a style="color:DodgerBlue;" href="http://www.gimnesia.net/dev/2025/dani/fauna2.html"> Fauna 2</a></p><p>- Fotos, numeros, llista random i fotos random</p></li>
+        <li><p><a style="color:DodgerBlue;" href="http://www.gimnesia.net/dev/2025/dani/cadena.html"> Cadena</a></p><p>- Joc de endevinar i puntuar de gimnesia</p></li>
+        
+    </ul>
+    
+</body>
+
+
+</html>
